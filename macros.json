@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Combat Rotation",
+    "steps": [
+      {
+        "step_type": "key",
+        "value": "5",
+        "delay_ms": 1000,
+        "label": ""
+      },
+      {
+        "step_type": "chat_command",
+        "value": "/assist Vlknuss",
+        "delay_ms": 1000,
+        "label": ""
+      },
+      {
+        "step_type": "chat_command",
+        "value": "/allpets attack",
+        "delay_ms": 1000,
+        "label": ""
+      },
+      {
+        "step_type": "delay",
+        "value": "",
+        "delay_ms": 2000,
+        "label": ""
+      },
+      {
+        "step_type": "key",
+        "value": "2",
+        "delay_ms": 1000,
+        "label": ""
+      },
+      {
+        "step_type": "chat_command",
+        "value": "/sit",
+        "delay_ms": 1000,
+        "label": ""
+      },
+      {
+        "step_type": "delay",
+        "value": "",
+        "delay_ms": 2000,
+        "label": ""
+      }
+    ],
+    "key5_interval": 60
+  }
+]
